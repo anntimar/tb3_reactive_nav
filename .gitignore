@@ -1,0 +1,19 @@
+# Python/ROS build
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+install/
+log/
+.colcon*/
+
+# Grandes/temporários
+*.db3
+*.mcap
+*.bag
+*.tar.gz
+bags/
+tb3_nav_reactive_bag/
+tb3_reactive_nav_repo/
+tb3_repo_entrega/
